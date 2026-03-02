@@ -1,0 +1,6 @@
+pdfplumber
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+openai

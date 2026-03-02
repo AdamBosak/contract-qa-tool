@@ -1,0 +1,112 @@
+[
+  {
+    "id": "merci_invoice_due",
+    "document": "KS vč.příloh_MERCI_25_OB20_085_odsouhlaseno_n.pdf",
+    "question": "Jaká je splatnost faktury?",
+    "expected": {
+      "must_include_citation": true,
+      "must_cite_files": ["KS vč.příloh_MERCI_25_OB20_085_odsouhlaseno_n.pdf"],
+      "must_match_any": ["21", "kalendář", "dn", "dní", "dnů", "splatn"],
+      "allow_not_found": false
+    }
+  },
+  {
+    "id": "agri_warranty",
+    "document": "Kupní smlouva_AGRI PRECISION_n.pdf",
+    "question": "Jak dlouhá je záruční doba na zboží?",
+    "expected": {
+      "must_include_citation": true,
+      "must_cite_files": ["Kupní smlouva_AGRI PRECISION_n.pdf"],
+      "must_match_any": ["24", "měs", "měsíc", "záruk", "záru"],
+      "allow_not_found": false
+    }
+  },
+  {
+    "id": "helago_total_price_vat",
+    "document": "Kupní smlouva_HELAGO_s.pdf",
+    "question": "Jaká je celková cena včetně DPH?",
+    "expected": {
+      "must_include_citation": true,
+      "must_cite_files": ["Kupní smlouva_HELAGO_s.pdf"],
+      "must_match_any": ["1.149.500", "1149500", "včetně DPH", "DPH", "cena"],
+      "allow_not_found": false
+    }
+  },
+  {
+    "id": "ep_total_price_vat",
+    "document": "Pisemna_zprava_zadavatele EP.pdf",
+    "question": "Jaká je smluvní cena v Kč s DPH?",
+    "expected": {
+      "must_include_citation": true,
+      "must_cite_files": ["Pisemna_zprava_zadavatele EP.pdf"],
+      "must_match_any": ["80 452 900", "80452900", "s DPH", "smluvní cena"],
+      "allow_not_found": false
+    }
+  },
+  {
+  "id": "pisemna_zprava_subject",
+  "document": "Písemná zpráva.pdf",
+  "question": "Jaký je název nebo předmět veřejné zakázky uvedený v dokumentu?",
+  "expected": {
+    "must_include_citation": true,
+    "must_cite_files": ["Písemná zpráva.pdf"],
+    "must_match_any": ["Název", "Předmět", "veřejn", "zakáz"],
+    "allow_not_found": false
+  }
+},
+  {
+    "id": "ms_total_price_vat",
+    "document": "S-6447_INF_2025_Microsoft_10-25_sign_anonym.pdf",
+    "question": "Jaká je kupní cena celkem včetně DPH?",
+    "expected": {
+      "must_include_citation": true,
+      "must_cite_files": ["S-6447_INF_2025_Microsoft_10-25_sign_anonym.pdf"],
+      "must_match_any": ["551 360,70", "551360,70", "551360.70", "včetně DPH", "DPH"],
+      "allow_not_found": false
+    }
+  },
+  {
+    "id": "oploceni_term",
+    "document": "SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf",
+    "question": "Jaký je termín provedení díla (od–do)?",
+    "expected": {
+      "must_include_citation": true,
+      "must_cite_files": ["SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf"],
+      "must_match_any": ["18.08.2025", "21.11.2025", "termín", "do", "od"],
+      "allow_not_found": false
+    }
+  },
+  {
+    "id": "telmax_invoice_due",
+    "document": "S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf",
+    "question": "Jaká je splatnost faktury?",
+    "expected": {
+      "must_include_citation": true,
+      "must_cite_files": ["S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf"],
+      "must_match_any": ["30", "dn", "dní", "dnů", "splatnost faktury", "splatn"],
+      "allow_not_found": false
+    }
+  },
+  {
+    "id": "abisko_total_price_vat",
+    "document": "S_0013_14802201_2025_ABISKO stavební s.r.o._Anonymizovaná.pdf",
+    "question": "Jaká je celková cena za dílo včetně DPH?",
+    "expected": {
+      "must_include_citation": true,
+      "must_cite_files": ["S_0013_14802201_2025_ABISKO stavební s.r.o._Anonymizovaná.pdf"],
+      "must_match_any": ["2 982 060,73", "2982060,73", "včetně DPH", "DPH", "cena za dílo"],
+      "allow_not_found": false
+    }
+  },
+  {
+  "id": "hokr_invoice_due",
+  "document": "S_0019_14802201_2025_HOKR s.r.o._smlouva anonymizovaná.pdf",
+  "question": "Jaká je splatnost faktury?",
+  "expected": {
+    "must_include_citation": true,
+    "must_cite_files": ["S_0019_14802201_2025_HOKR s.r.o._smlouva anonymizovaná.pdf"],
+    "must_match_any": ["splatn", "dn", "dní", "dnů", "faktur"],
+    "allow_not_found": true
+  }
+}
+]

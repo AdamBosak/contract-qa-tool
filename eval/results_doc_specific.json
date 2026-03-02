@@ -1,0 +1,228 @@
+{
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "merci_invoice_due",
+      "question": "Jaká je splatnost faktury?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "Splatnost je 21 kalendářních dnů od doručení faktury kupujícímu (pokud je vystavena v souladu s platebními podmínkami a náležitostmi). [KS vč.příloh_MERCI_25_OB20_085_odsouhlaseno_n.pdf, str. 3]\n\n„Faktura je splatná ve lhůtě 21 kalendářních dnů od jejího doručení kupujícímu…“ [KS vč.příloh_MERCI_25_OB20_085_odsouhlaseno_n.pdf, str. 3]",
+      "cited_pages": [
+        3,
+        3
+      ],
+      "sources_used": [
+        {
+          "file": "KS vč.příloh_MERCI_25_OB20_085_odsouhlaseno_n.pdf",
+          "page": 3,
+          "chunk": 0
+        }
+      ],
+      "cited_files": [
+        "KS vč.příloh_MERCI_25_OB20_085_odsouhlaseno_n.pdf",
+        "KS vč.příloh_MERCI_25_OB20_085_odsouhlaseno_n.pdf"
+      ]
+    },
+    {
+      "id": "agri_warranty",
+      "question": "Jak dlouhá je záruční doba na zboží?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "24 měsíců ode dne podpisu Protokolů pověřenými zástupci obou stran (není-li ve smlouvě uvedena delší záruční doba; viz čl. IV). „Dodavatel poskytuje na Zboží kupujícímu záruku v délce 24 měsíců ode dne podpisu Protokolů pověřenými zástupci obou smluvních stran, nevyplývá-li z této smlouvy záruční doba delší (viz čl. IV).“ [Kupní smlouva_AGRI PRECISION_n.pdf, str. 5]",
+      "cited_pages": [
+        5
+      ],
+      "sources_used": [
+        {
+          "file": "Kupní smlouva_AGRI PRECISION_n.pdf",
+          "page": 5,
+          "chunk": 11
+        }
+      ],
+      "cited_files": [
+        "Kupní smlouva_AGRI PRECISION_n.pdf"
+      ]
+    },
+    {
+      "id": "helago_total_price_vat",
+      "question": "Jaká je celková cena včetně DPH?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "1 149 500 Kč. „Celková cena za zboží včetně DPH činí 1.149.500,- Kč.“ [Kupní smlouva_HELAGO_s.pdf, str. 2]",
+      "cited_pages": [
+        2
+      ],
+      "sources_used": [
+        {
+          "file": "Kupní smlouva_HELAGO_s.pdf",
+          "page": 2,
+          "chunk": 13
+        },
+        {
+          "file": "Kupní smlouva_HELAGO_s.pdf",
+          "page": 3,
+          "chunk": 0
+        }
+      ],
+      "cited_files": [
+        "Kupní smlouva_HELAGO_s.pdf"
+      ]
+    },
+    {
+      "id": "ep_total_price_vat",
+      "question": "Jaká je smluvní cena v Kč s DPH?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "27 528 000,00 CZK. „Smluvní cena v Kč s DPH 27 528 000,00 CZK“ [Pisemna_zprava_zadavatele EP.pdf, str. 1]",
+      "cited_pages": [
+        1
+      ],
+      "sources_used": [
+        {
+          "file": "Pisemna_zprava_zadavatele EP.pdf",
+          "page": 1,
+          "chunk": 7
+        }
+      ],
+      "cited_files": [
+        "Pisemna_zprava_zadavatele EP.pdf"
+      ]
+    },
+    {
+      "id": "pisemna_zprava_subject",
+      "question": "Jaký je název nebo předmět veřejné zakázky uvedený v dokumentu?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "- Název veřejné zakázky: „Obměna technologických center Středočeského kraje“. [Písemná zpráva.pdf, str. 1]\n- Předmět: „uzavření Smlouvy na zajištění implementace a servisní zajištění Technologických center Středočeského kraje.“ [Písemná zpráva.pdf, str. 1]",
+      "cited_pages": [
+        1,
+        1
+      ],
+      "sources_used": [
+        {
+          "file": "Písemná zpráva.pdf",
+          "page": 1,
+          "chunk": 0
+        },
+        {
+          "file": "Písemná zpráva.pdf",
+          "page": 4,
+          "chunk": 0
+        }
+      ],
+      "cited_files": [
+        "Písemná zpráva.pdf",
+        "Písemná zpráva.pdf"
+      ]
+    },
+    {
+      "id": "ms_total_price_vat",
+      "question": "Jaká je kupní cena celkem včetně DPH?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "551 360,70 Kč včetně DPH. „tj. celkem 551 360,70 Kč … včetně DPH.“ [S-6447_INF_2025_Microsoft_10-25_sign_anonym.pdf, str. 2]",
+      "cited_pages": [
+        2
+      ],
+      "sources_used": [
+        {
+          "file": "S-6447_INF_2025_Microsoft_10-25_sign_anonym.pdf",
+          "page": 2,
+          "chunk": 0
+        }
+      ],
+      "cited_files": [
+        "S-6447_INF_2025_Microsoft_10-25_sign_anonym.pdf"
+      ]
+    },
+    {
+      "id": "oploceni_term",
+      "question": "Jaký je termín provedení díla (od–do)?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "18.08.2025–21.11.2025. „Dodavatel provede (tj. dokončí a předá) dílo … v termínu od 18.08.2025 do 21.11.2025.“ [SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf, str. 4]",
+      "cited_pages": [
+        4
+      ],
+      "sources_used": [
+        {
+          "file": "SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf",
+          "page": 2,
+          "chunk": 1
+        },
+        {
+          "file": "SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf",
+          "page": 4,
+          "chunk": 0
+        }
+      ],
+      "cited_files": [
+        "SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf"
+      ]
+    },
+    {
+      "id": "telmax_invoice_due",
+      "question": "Jaká je splatnost faktury?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "Splatnost faktury je 30 kalendářních dnů. „Lhůta splatnosti 30 kalendářních dnů počíná běžet znovu ode dne doručení doplněného/opraveného daňového dokladu Kupujícímu.“ [S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf, str. 3]",
+      "cited_pages": [
+        3
+      ],
+      "sources_used": [
+        {
+          "file": "S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf",
+          "page": 3,
+          "chunk": 0
+        }
+      ],
+      "cited_files": [
+        "S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf"
+      ]
+    },
+    {
+      "id": "abisko_total_price_vat",
+      "question": "Jaká je celková cena za dílo včetně DPH?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "Celková cena za dílo činí 2 982 060,73 Kč včetně DPH. „Celková cena za dílo činí 2 982 060,73 Kč včetně DPH.“ [S_0013_14802201_2025_ABISKO stavební s.r.o._Anonymizovaná.pdf, str. 4]",
+      "cited_pages": [
+        4
+      ],
+      "sources_used": [
+        {
+          "file": "S_0013_14802201_2025_ABISKO stavební s.r.o._Anonymizovaná.pdf",
+          "page": 4,
+          "chunk": 0
+        }
+      ],
+      "cited_files": [
+        "S_0013_14802201_2025_ABISKO stavební s.r.o._Anonymizovaná.pdf"
+      ]
+    },
+    {
+      "id": "hokr_invoice_due",
+      "question": "Jaká je splatnost faktury?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "30 kalendářních dnů. Pokud je faktura vrácena k doplnění/opravení, „Lhůta splatnosti 30 kalendářních dnů počíná běžet znovu ode dne doručení doplněného/opraveného daňového dokladu Kupujícímu.“ [S_0019_14802201_2025_HOKR s.r.o._smlouva anonymizovaná.pdf, str. 3]",
+      "cited_pages": [
+        3
+      ],
+      "sources_used": [
+        {
+          "file": "S_0019_14802201_2025_HOKR s.r.o._smlouva anonymizovaná.pdf",
+          "page": 3,
+          "chunk": 5
+        }
+      ],
+      "cited_files": [
+        "S_0019_14802201_2025_HOKR s.r.o._smlouva anonymizovaná.pdf"
+      ]
+    }
+  ]
+}

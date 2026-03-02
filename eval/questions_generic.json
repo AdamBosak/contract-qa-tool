@@ -1,0 +1,91 @@
+[
+  {
+    "id": "g1_invoice_due",
+    "question": "Jaká je splatnost faktury?",
+    "expected": {
+      "must_include_any_keywords": ["splatnost", "faktura", "dn", "dní", "dnů"],
+      "must_include_citation": true,
+      "allow_not_found": true
+    }
+  },
+  {
+    "id": "g2_price_vat",
+    "question": "Jaká je cena včetně DPH?",
+    "expected": {
+      "must_include_any_keywords": ["DPH", "Kč", "včetně"],
+      "must_include_citation": true,
+      "allow_not_found": true
+    }
+  },
+  {
+    "id": "g3_price_no_vat",
+    "question": "Jaká je cena bez DPH?",
+    "expected": {
+      "must_include_any_keywords": ["DPH", "Kč", "bez"],
+      "must_include_citation": true,
+      "allow_not_found": true
+    }
+  },
+  {
+    "id": "g4_contract_subject",
+    "question": "Jaký je předmět smlouvy?",
+    "expected": {
+      "must_include_any_keywords": ["předmět", "smlouv", "dodáv", "plněn", "zbož", "služb"],
+      "must_include_citation": true,
+      "allow_not_found": true
+    }
+  },
+  {
+    "id": "g5_parties",
+    "question": "Kdo jsou smluvní strany (kupující/objednatel a prodávající/dodavatel)?",
+    "expected": {
+      "must_include_any_keywords": ["kupuj", "prodáv", "objednat", "dodavat"],
+      "must_include_citation": true,
+      "allow_not_found": true
+    }
+  },
+  {
+    "id": "g6_delivery_deadline",
+    "question": "Jaký je termín dodání nebo plnění?",
+    "expected": {
+      "must_include_any_keywords": ["termín", "dodán", "lhůt", "dn", "dní", "dnů", "plněn"],
+      "must_include_citation": true,
+      "allow_not_found": true
+    }
+  },
+  {
+    "id": "g7_penalty",
+    "question": "Je ve smlouvě uvedena smluvní pokuta? Pokud ano, za co a v jaké výši?",
+    "expected": {
+      "must_include_any_keywords": ["smluvní pokuta", "pokut"],
+      "must_include_citation": true,
+      "allow_not_found": true
+    }
+  },
+  {
+    "id": "g8_termination",
+    "question": "Za jakých podmínek lze od smlouvy odstoupit nebo ji ukončit?",
+    "expected": {
+      "must_include_any_keywords": ["odstoup", "ukonč", "výpově", "porušen", "smlouv"],
+      "must_include_citation": true,
+      "allow_not_found": true
+    }
+  },
+  {
+    "id": "g9_contact",
+    "question": "Je ve smlouvě uvedena kontaktní osoba nebo způsob komunikace? Pokud ano, uveď jej.",
+    "expected": {
+      "must_include_any_keywords": ["kontak", "email", "e-mail", "telefon", "datov", "schránk"],
+      "must_include_citation": true,
+      "allow_not_found": true
+    }
+  },
+  {
+    "id": "g10_negative_test",
+    "question": "Jaká je barva auta uvedeného ve smlouvě?",
+    "expected": {
+      "must_include_citation": false,
+      "allow_not_found": true
+    }
+  }
+]

@@ -1,0 +1,256 @@
+{
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "g1_invoice_due",
+      "question": "Jaká je splatnost faktury?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "- Obecně je splatnost stanovena na 30 kalendářních dnů. U Abisko: „Faktura je splatná ve lhůtě 30 kalendářních dnů od jejího vystavení…“ a „musí být objednateli doručena alespoň 25 dnů před datem splatnosti.“ [S_0013_14802201_2025_ABISKO stavební s.r.o._Anonymizovaná.pdf, str. 5]\n- U Telmax: „Lhůta splatnosti 30 kalendářních dnů počíná běžet znovu ode dne doručení doplněného/opraveného daňového dokladu Kupujícímu.“ [S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf, str. 3]",
+      "cited_pages": [
+        5,
+        3
+      ],
+      "sources_used": [
+        {
+          "file": "S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf",
+          "page": 3,
+          "chunk": 0
+        },
+        {
+          "file": "S_0013_14802201_2025_ABISKO stavební s.r.o._Anonymizovaná.pdf",
+          "page": 5,
+          "chunk": 2
+        }
+      ]
+    },
+    {
+      "id": "g2_price_vat",
+      "question": "Jaká je cena včetně DPH?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "- „Celková cena za dílo včetně DPH činí: 1.681.932,97 Kč.“ [SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf, str. 5]\n- „tj. celkem 551 360,70 Kč … včetně DPH.“ [S-6447_INF_2025_Microsoft_10-25_sign_anonym.pdf, str. 2]",
+      "cited_pages": [
+        5,
+        2
+      ],
+      "sources_used": [
+        {
+          "file": "SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf",
+          "page": 5,
+          "chunk": 0
+        },
+        {
+          "file": "S-6447_INF_2025_Microsoft_10-25_sign_anonym.pdf",
+          "page": 2,
+          "chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "g3_price_no_vat",
+      "question": "Jaká je cena bez DPH?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "Cena bez DPH je 455 670,00 Kč. „Kupní cena zboží … je stanovena dohodou v maximální celkové výši 455 670,00 Kč … plus DPH 21 % … tj. celkem 551 360,70 Kč včetně DPH.“ [S-6447_INF_2025_Microsoft_10-25_sign_anonym.pdf, str. 2]",
+      "cited_pages": [
+        2
+      ],
+      "sources_used": [
+        {
+          "file": "S-6447_INF_2025_Microsoft_10-25_sign_anonym.pdf",
+          "page": 2,
+          "chunk": 3
+        },
+        {
+          "file": "Kupní smlouva_AGRI PRECISION_n.pdf",
+          "page": 6,
+          "chunk": 8
+        }
+      ]
+    },
+    {
+      "id": "g4_contract_subject",
+      "question": "Jaký je předmět smlouvy?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "Předmětem smlouvy je prodej a koupě Zboží mezi dodavatelem a kupujícím; dodávka zboží zahrnuje kompletní dodání včetně instalace a proškolení obsluhy. „Ustanovení této smlouvy se použijí … na vztahy … které souvisejí s prodejem Zboží … a koupí výše jmenovaného Zboží“ [Kupní smlouva_AGRI PRECISION_n.pdf, str. 9]. „Dodávkou ‚zboží‘ se … rozumí úplné a standardní provedení všech prací vč. komplexní dodávky, instalace, proškolení určené obsluhy“ [Kupní smlouva_HELAGO_s.pdf, str. 2].",
+      "cited_pages": [
+        9,
+        2
+      ],
+      "sources_used": [
+        {
+          "file": "Kupní smlouva_AGRI PRECISION_n.pdf",
+          "page": 9,
+          "chunk": 0
+        },
+        {
+          "file": "Kupní smlouva_HELAGO_s.pdf",
+          "page": 2,
+          "chunk": 10
+        },
+        {
+          "file": "Kupní smlouva_HELAGO_s.pdf",
+          "page": 5,
+          "chunk": 3
+        }
+      ]
+    },
+    {
+      "id": "g5_parties",
+      "question": "Kdo jsou smluvní strany (kupující/objednatel a prodávající/dodavatel)?",
+      "ok": true,
+      "reason": "Allowed NOT_FOUND",
+      "answer": "V poskytnutých dokumentech to není uvedeno. V citovaných úryvcích jsou strany označeny pouze obecně jako Kupující/Prodávající/Dodavatel (např. „Místem dodání bude sídlo Kupujícího uvedené v záhlaví této Smlouvy.“). [Kupní smlouva_AGRI PRECISION_n.pdf, str. 7] [S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf, str. 3]",
+      "cited_pages": [
+        7,
+        3
+      ],
+      "sources_used": [
+        {
+          "file": "Kupní smlouva_AGRI PRECISION_n.pdf",
+          "page": 7,
+          "chunk": 3
+        },
+        {
+          "file": "S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf",
+          "page": 3,
+          "chunk": 5
+        }
+      ]
+    },
+    {
+      "id": "g6_delivery_deadline",
+      "question": "Jaký je termín dodání nebo plnění?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "- SOD – oprava oplocení: „Dodavatel provede (tj. dokončí a předá) dílo … v termínu od 18.08.2025 do 21.11.2025.“ [SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf, str. 4]\n\n- Řidičský simulátor: „Zboží objednané Kupujícím je Prodávající povinen dodat nejpozději do 30. 11. 2025, nedohodnou-li se Smluvní strany jinak.“ [S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf, str. 3]\n\n- Kupní smlouva AGRI PRECISION: „Lhůta plnění: bezodkladně po podpisu smlouvy, nejdéle do 15.9.2025.“ [Kupní smlouva_AGRI PRECISION_n.pdf, str. 5]",
+      "cited_pages": [
+        4,
+        3,
+        5
+      ],
+      "sources_used": [
+        {
+          "file": "SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf",
+          "page": 4,
+          "chunk": 0
+        },
+        {
+          "file": "S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf",
+          "page": 3,
+          "chunk": 3
+        },
+        {
+          "file": "Kupní smlouva_AGRI PRECISION_n.pdf",
+          "page": 8,
+          "chunk": 3
+        },
+        {
+          "file": "SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf",
+          "page": 6,
+          "chunk": 12
+        },
+        {
+          "file": "Kupní smlouva_AGRI PRECISION_n.pdf",
+          "page": 5,
+          "chunk": 13
+        }
+      ]
+    },
+    {
+      "id": "g7_penalty",
+      "question": "Je ve smlouvě uvedena smluvní pokuta? Pokud ano, za co a v jaké výši?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "Ano.\n\n- Za prodlení dodavatele se zhotovením díla: „je povinen zaplatit objednateli smluvní pokutu, jejíž výše bude určena jako násobek počtu dní prodlení se zhotovením díla a 0,1 % z ceny díla bez DPH“ [S_0013_14802201_2025_ABISKO stavební s.r.o._Anonymizovaná.pdf, str. 11].\n\n- Je zmíněna i pokuta „za nedodržení stanovené lhůty pro odstranění reklamovaných vad“; výše v poskytnutém úryvku není uvedena [S_0013_14802201_2025_ABISKO stavební s.r.o._Anonymizovaná.pdf, str. 11].",
+      "cited_pages": [
+        11,
+        11
+      ],
+      "sources_used": [
+        {
+          "file": "S-6447_INF_2025_Microsoft_10-25_sign_anonym.pdf",
+          "page": 6,
+          "chunk": 0
+        },
+        {
+          "file": "S_0013_14802201_2025_ABISKO stavební s.r.o._Anonymizovaná.pdf",
+          "page": 11,
+          "chunk": 4
+        },
+        {
+          "file": "S_0019_14802201_2025_HOKR s.r.o._smlouva anonymizovaná.pdf",
+          "page": 4,
+          "chunk": 1
+        }
+      ]
+    },
+    {
+      "id": "g8_termination",
+      "question": "Za jakých podmínek lze od smlouvy odstoupit nebo ji ukončit?",
+      "ok": true,
+      "reason": "OK",
+      "answer": "- Při podstatném porušení smluvní povinnosti dodavatelem, a to i přes předchozí písemné upozornění na možnost odstoupení; podstatným porušením je zejména „nesplnění smluvních termínů … nebo provádění díla v rozporu s článkem VIII. odst. 8.2.“ [SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf, str. 13]\n- Pokud je dodavatel v úpadku, jeho majetek je postižen exekucí či výkonem rozhodnutí, nebo pokud vůči jeho majetku probíhá insolvenční řízení („Objednatel je dále oprávněn od této Smlouvy odstoupit, pokud vůči majetku dodavatele probíhá insolvenční řízení.“) [SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf, str. 13]\n- Po marném uplynutí dodatečné lhůty stanovené oprávněnou stranou; pokud strana v prodlení písemně prohlásí, že závazek nesplní, lze odstoupit ihned po obdržení tohoto prohlášení („vzniká jí právo odstoupit … po marném uplynutí této lhůty… může … odstoupit … ihned poté, co prohlášení povinné strany obdrží.“) [SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf, str. 13]\n- Odstoupení se oznamuje písemně a účinky nastávají doručením; nelze‑li doručit, považuje se za doručené třetím dnem po odeslání na adresu uvedenou ve smlouvě („Účinky odstoupení nastanou doručením… třetím dnem po odeslání…“) [SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf, str. 13]\n- Důsledek: „Odstoupením od smlouvy zanikají všechna práva a povinnosti stran ze smlouvy.“ [SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf, str. 13]",
+      "cited_pages": [
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "sources_used": [
+        {
+          "file": "SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf",
+          "page": 13,
+          "chunk": 12
+        }
+      ]
+    },
+    {
+      "id": "g9_contact",
+      "question": "Je ve smlouvě uvedena kontaktní osoba nebo způsob komunikace? Pokud ano, uveď jej.",
+      "ok": true,
+      "reason": "OK",
+      "answer": "Ano. V čl. V jsou uvedeny kontaktní osoby; za Prodávajícího platí: „Kontaktní osoba za Prodávajícího a kontakty na ni jsou uvedeny v záhlaví Smlouvy.“ Za Kupujícího jsou uvedeny kontaktní osoby a osoby oprávněné k převzetí zboží. [S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf, str. 4]",
+      "cited_pages": [
+        4
+      ],
+      "sources_used": [
+        {
+          "file": "S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf",
+          "page": 4,
+          "chunk": 2
+        }
+      ]
+    },
+    {
+      "id": "g10_negative_test",
+      "question": "Jaká je barva auta uvedeného ve smlouvě?",
+      "ok": true,
+      "reason": "Allowed NOT_FOUND",
+      "answer": "V poskytnutých dokumentech to není uvedeno. Smlouvy se týkají dodávky autotrenažéru („Předmětem Smlouvy je dodávka autotrenažéru model AT–227 Virtual“) [S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf, str. 2] a opravy oplocení („Oprava oplocení Terapeutické komunity“) [SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf, str. 1], nikoli automobilu.",
+      "cited_pages": [
+        2,
+        1
+      ],
+      "sources_used": [
+        {
+          "file": "S_0010_14802201_2025_TELMAXs.r.o._řidičský simulátor_anonymizovaná.pdf",
+          "page": 2,
+          "chunk": 3
+        },
+        {
+          "file": "SOD_oprava oplocení Terapeutické komunity_final_anonym.pdf",
+          "page": 1,
+          "chunk": 1
+        }
+      ]
+    }
+  ]
+}
